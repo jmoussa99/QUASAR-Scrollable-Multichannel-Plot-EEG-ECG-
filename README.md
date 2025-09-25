@@ -27,3 +27,7 @@ Downsampling
 
 Interactivity
 - Plotly provides pan, zoom, and a range slider. Quick buttons (EEG Only, ECG+CM Only, Show All) make it easy to focus on specific signals.
+
+Chat GPT was used to assist in debugging the code.
+
+Link to Video: https://drive.google.com/drive/folders/1Me2ikpKPS9xlylnqNKVQVR1_tmr3K2Fx?usp=sharing
